@@ -1,45 +1,19 @@
-# AntiSpoof Face Detection SDK – Pricing
+## Affordable Enterprise Face Detection SDK
 
-## Choose Your License
+Get powerful Face Detection, Face Liveness Detection, and Anti-Spoofing capabilities at a highly competitive price.
 
-### 15 Days Free Trial
+**Up to 4X Lower Pricing Compared to Market Alternatives!**
 
-**Price: ₹0**
+- 15 Days Free Trial
+- Enterprise Lifetime Package: **₹50,000**
+- One-Time Payment
+- Lifetime Usage License
+- No Recurring Subscription Fee
 
-- 15 days free evaluation access.
-- Test SDK capabilities.
-- Evaluate integration with your application.
-- No upfront payment required.
+Get enterprise-level face verification capabilities without the high cost of traditional solutions.
 
-### Enterprise Lifetime Package
+**Detect Real Faces. Block Fake Faces. Secure Every Application.**
 
-**Price: ₹50,000 (One-Time Payment)**
+Contact: support@gryzion.com
 
-- Lifetime SDK usage license.
-- Commercial application integration.
-- No recurring subscription fee.
-- SDK integration documentation.
-- Technical integration support as per agreed terms.
-
-## Why Choose AntiSpoof Face Detection SDK?
-
-- Advanced face liveness detection.
-- Anti-spoofing capabilities.
-- Developer-friendly integration.
-- Flexible commercial licensing.
-
-## How to Purchase
-
-1. Contact our sales team.
-2. Request your 15-day free trial.
-3. Evaluate the SDK.
-4. Confirm your purchase.
-5. Receive your lifetime commercial license.
-
-## Important License Information
-
-Lifetime usage applies according to the agreed license terms. Updates, maintenance, support duration, and permitted applications are governed by the license agreement.
-
-**Start Your 15-Day Free Trial Today!**
-
-**One Payment. Lifetime Usage. No Recurring Subscription.**
+Website: https://antispoof.gyzion.com
