@@ -84,7 +84,3 @@ Interested in integrating AntiSpoof Face Detection SDK?
 ## Detect Real Faces. Block Fake Faces. Secure Every Application.
 
 ---
-
-## Future Expansion
-
-Banking & Financial Applications, KYC, and Fintech solutions may be introduced in future releases after additional accuracy validation and testing.
